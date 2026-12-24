@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ComfyUI 工作流",
+    "description": "把本机 ComfyUI 接成 MCP 服务：读取、修改、搭建和运行工作流，41 个工具。默认 compact 模式只常驻 3 个入口工具，其余经 call_tool 调用；需要 ComfyUI 已在本机 127.0.0.1:8188 运行（或设置 COMFYUI_URL）。"
+  }
+}

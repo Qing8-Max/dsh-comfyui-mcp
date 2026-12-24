@@ -1,0 +1,16 @@
+- insert:
+    - id: mcp-comfyui
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: comfyui
+        transport: stdio
+        command: npx
+        args:
+          - '-y'
+          - 'comfyui-mcp@^0.52.207'
+        env:
+          COMFYUI_URL: 'http://127.0.0.1:8188'
+          COMFYUI_MCP_TOOL_MODE: 'compact'
+        failOnStartupError: false
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 300000

@@ -1,0 +1,42 @@
+{
+  "name": "dsh-comfyui-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DeepSeek Harness bundle that connects a local ComfyUI instance through comfyui-mcp (v0.52.207): 41 MCP tools for reading, editing, building and running ComfyUI workflows.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "comfyui",
+    "mcp",
+    "mcp-server",
+    "workflow",
+    "image-generation"
+  ],
+  "license": "MIT",
+  "author": "qingfengshangnanzhi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Qing8-Max/dsh-comfyui-mcp.git"
+  },
+  "homepage": "https://github.com/Qing8-Max/dsh-comfyui-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Qing8-Max/dsh-comfyui-mcp/issues"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

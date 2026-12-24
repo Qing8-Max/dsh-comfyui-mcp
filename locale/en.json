@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ComfyUI workflows",
+    "description": "Connects a local ComfyUI instance as an MCP service: read, edit, build and run workflows with 41 tools. The default compact mode exposes 3 entry tools and reaches the rest through call_tool; requires ComfyUI running at 127.0.0.1:8188 (or COMFYUI_URL)."
+  }
+}
