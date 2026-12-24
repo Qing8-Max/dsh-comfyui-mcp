@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "title": {
+    "en": "ComfyUI workflows",
+    "zh": "ComfyUI 工作流"
+  },
+  "description": {
+    "en": "Connect a local ComfyUI instance to DeepSeek Harness through comfyui-mcp: 41 MCP tools to read, edit, build and run ComfyUI workflows.",
+    "zh": "通过 comfyui-mcp 把本机 ComfyUI 接成 DeepSeek Harness 的 MCP 服务：41 个工具，可读取、修改、搭建并运行 ComfyUI 工作流。"
+  },
+  "metadata": {
+    "categories": {
+      "development": {
+        "title": {
+          "en": "Development",
+          "zh": "开发"
+        }
+      }
+    },
+    "labels": {
+      "image-generation": {
+        "title": {
+          "en": "Image generation",
+          "zh": "图像生成"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-comfyui-mcp",
+      "title": {
+        "en": "ComfyUI workflows",
+        "zh": "ComfyUI 工作流"
+      },
+      "description": {
+        "en": "Connect a local ComfyUI instance (default http://127.0.0.1:8188) as an MCP service: read, edit, build and run workflows, inspect queue/history, visualize, manage models. 41 tools; compact mode exposes 3 entry tools and reaches the rest through call_tool. ComfyUI must already be running.",
+        "zh": "把本机 ComfyUI（默认 http://127.0.0.1:8188）接成 MCP 服务：读取、修改、搭建、运行工作流，查看队列/历史、流程图、管理模型。共 41 个工具；compact 模式常驻 3 个入口，其余经 call_tool 调用。使用前需先启动 ComfyUI。"
+      },
+      "icon": "icon.svg",
+      "author": "qingfengshangnanzhi",
+      "homepage": "https://www.npmjs.com/package/dsh-comfyui-mcp",
+      "metadata": {
+        "category": "development",
+        "keywords": [
+          "comfyui",
+          "workflow",
+          "image-generation",
+          "mcp",
+          "mcp-server"
+        ],
+        "labels": [
+          "image-generation"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798072089,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
